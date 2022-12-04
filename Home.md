@@ -3,3 +3,7 @@ Cahier des charges :
 
 Plan de développement :
 [Plan_de_developpement-Groupe_2.pdf](https://github.com/Graigauri/IA-G2/files/10144040/Plan_de_developpement-Groupe_2.pdf)
+
+Plan de test : 
+
+Rapport final : 
