@@ -6,5 +6,5 @@ Plan de développement :
 
 Plan de test : 
 
-Rapport final : [rapport.pdf](https://github.com/Graigauri/IA-G2/files/10149557/rapport.pdf)
+Rapport final :
 
