@@ -6,5 +6,4 @@ Plan de développement :
 
 Plan de test : 
 
-Rapport final :
-
+Rapport final : [rapport de projet Groupe n°2.pdf](https://github.com/Graigauri/IA-G2/files/10149647/rapport.de.projet.Groupe.n.2.pdf)
