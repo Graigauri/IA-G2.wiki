@@ -6,4 +6,4 @@ Plan de développement :
 
 Plan de test : [Plan de tests Groupe n°2.pdf](https://github.com/Graigauri/IA-G2/files/10149654/Plan.de.tests.Groupe.n.2.pdf)
 
-Rapport de projet : [Rapport de projet Groupe n°2 .pdf](https://github.com/Graigauri/IA-G2/files/10149656/Rapport.de.projet.Groupe.n.2.pdf)
+Rapport de projet : [Rapport_de_projet-Groupe_2.pdf](https://github.com/Graigauri/IA-G2/files/10155286/Rapport_de_projet-Groupe_2.pdf)
